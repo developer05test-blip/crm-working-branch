@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "pancholi",
+  "APP_NAME": "Pancholi Developers",
+  "DEFAULT_DOMAIN": "crm.pancholidevelopers.in",
+  "LOGO_ASSET": "assets/flavors/pancholi/logo.png",
+  "ICON_ASSET": "assets/flavors/pancholi/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#4A2B08",
+  "SECONDARY_COLOR": "#703C04",
+  "INK_COLOR": "#4A2B08",
+  "ACCENT_COLOR": "#4A2B08",
+  "NAVY_COLOR": "#4A2B08"
+}

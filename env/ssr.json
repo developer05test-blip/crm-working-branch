@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "ssr",
+  "APP_NAME": "Shubh Sankalp",
+  "DEFAULT_DOMAIN": "ssr.siplcloud.com",
+  "PRIMARY_COLOR": "#3B2A98",
+  "SECONDARY_COLOR": "#0794CC",
+  "INK_COLOR": "#1D3855",
+  "LOGO_ASSET": "assets/flavors/ssr/logo.png",
+  "LOGO_SQUARE": true,
+  "ICON_ASSET": "assets/flavors/ssr/icon.png",
+  "ACCENT_COLOR": "#3B2A98",
+  "NAVY_COLOR": "#1D3855"
+}

@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "gbg",
+  "APP_NAME": "GAJ BY GAJ",
+  "DEFAULT_DOMAIN": "crm.gbgcolonizer.com",
+  "LOGO_ASSET": "assets/flavors/gbg/logo.png",
+  "ICON_ASSET": "assets/flavors/gbg/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#0564B2",
+  "SECONDARY_COLOR": "#EC7D0A",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#0564B2",
+  "NAVY_COLOR": "#1D3855"
+}

@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "ppw",
+  "APP_NAME": "PlotPropertyWala",
+  "DEFAULT_DOMAIN": "plotinjaipur.com",
+  "LOGO_ASSET": "assets/flavors/ppw/logo.png",
+  "ICON_ASSET": "assets/flavors/ppw/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#D2080B",
+  "SECONDARY_COLOR": "#D2080B",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#D2080B",
+  "NAVY_COLOR": "#1D3855"
+}

@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "soodone",
+  "APP_NAME": "Sood One",
+  "DEFAULT_DOMAIN": "pratik.siplcloud.com",
+  "LOGO_ASSET": "assets/flavors/soodone/logo.png",
+  "ICON_ASSET": "assets/flavors/soodone/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#000000",
+  "SECONDARY_COLOR": "#FFD700",
+  "INK_COLOR": "#000000",
+  "ACCENT_COLOR": "#000000",
+  "NAVY_COLOR": "#000000"
+}

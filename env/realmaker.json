@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "realmaker",
+  "APP_NAME": "RealMaker",
+  "DEFAULT_DOMAIN": "realmaker.co.in",
+  "LOGO_ASSET": "assets/flavors/realmaker/logo.png",
+  "ICON_ASSET": "assets/flavors/realmaker/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#1D3855",
+  "SECONDARY_COLOR": "#2896D3",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#1D3855",
+  "NAVY_COLOR": "#1D3855"
+}

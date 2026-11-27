@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "dreamplus",
+  "APP_NAME": "Dream Plus",
+  "DEFAULT_DOMAIN": "thedreamplus.in",
+  "LOGO_ASSET": "assets/flavors/dreamplus/logo.png",
+  "ICON_ASSET": "assets/flavors/dreamplus/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#234E9A",
+  "SECONDARY_COLOR": "#EA5640",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#234E9A",
+  "NAVY_COLOR": "#1D3855"
+}

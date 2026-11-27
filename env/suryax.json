@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "suryax",
+  "APP_NAME": "Suryax",
+  "DEFAULT_DOMAIN": "crm.suryax.com",
+  "LOGO_ASSET": "assets/flavors/suryax/logo.png",
+  "ICON_ASSET": "assets/flavors/suryax/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#0E6469",
+  "SECONDARY_COLOR": "#1DC9D4",
+  "INK_COLOR": "#0E6469",
+  "ACCENT_COLOR": "#0E6469",
+  "NAVY_COLOR": "#0E6469"
+}

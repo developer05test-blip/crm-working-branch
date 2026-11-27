@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "aadharprime",
+  "APP_NAME": "Aadhar Prime",
+  "DEFAULT_DOMAIN": "aadharprimecrm.com",
+  "LOGO_ASSET": "assets/flavors/aadharprime/logo.png",
+  "ICON_ASSET": "assets/flavors/aadharprime/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#38621E",
+  "SECONDARY_COLOR": "#08C754",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#38621E",
+  "NAVY_COLOR": "#1D3855"
+}

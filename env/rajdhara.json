@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "rajdhara",
+  "APP_NAME": "RajDhara",
+  "DEFAULT_DOMAIN": "rajdharacolonizers.com",
+  "LOGO_ASSET": "assets/flavors/rajdhara/logo.png",
+  "ICON_ASSET": "assets/flavors/rajdhara/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#1165B0",
+  "SECONDARY_COLOR": "#126BBA",
+  "INK_COLOR": "#1165B0",
+  "ACCENT_COLOR": "#1165B0",
+  "NAVY_COLOR": "#1165B0"
+}

@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "ipm",
+  "APP_NAME": "Indore Property Management",
+  "DEFAULT_DOMAIN": "indorepropertymanagement.in",
+  "LOGO_ASSET": "assets/flavors/ipm/logo.png",
+  "ICON_ASSET": "assets/flavors/ipm/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#343385",
+  "SECONDARY_COLOR": "#EB5F22",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#343385",
+  "NAVY_COLOR": "#1D3855"
+}

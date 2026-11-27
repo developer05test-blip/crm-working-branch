@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "SellXpert", "request": "launch", "type": "dart",
+      "args": ["--flavor", "sellxpert", "--dart-define-from-file=env/sellxpert.json"] },
+    { "name": "SSR (Shubh Sankalp)", "request": "launch", "type": "dart",
+      "args": ["--flavor", "ssr", "--dart-define-from-file=env/ssr.json"] }
+  ]
+}

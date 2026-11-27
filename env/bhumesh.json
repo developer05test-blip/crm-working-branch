@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "bhumesh",
+  "APP_NAME": "Bhumesh Realtors",
+  "DEFAULT_DOMAIN": "",
+  "LOGO_ASSET": "assets/flavors/bhumesh/logo.png",
+  "ICON_ASSET": "assets/flavors/bhumesh/icon.png",
+  "LOGO_SQUARE": false,
+  "PRIMARY_COLOR": "#1F6FBF",
+  "SECONDARY_COLOR": "#0A9BE0",
+  "INK_COLOR": "#2F2F73",
+  "ACCENT_COLOR": "#1F6FBF",
+  "NAVY_COLOR": "#2F2F73"
+}

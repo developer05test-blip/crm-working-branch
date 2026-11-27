@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "shivardhan",
+  "APP_NAME": "Shivardhan",
+  "DEFAULT_DOMAIN": "shivardhan.com",
+  "LOGO_ASSET": "assets/flavors/shivardhan/logo.png",
+  "ICON_ASSET": "assets/flavors/shivardhan/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#1165B0",
+  "SECONDARY_COLOR": "#126BBA",
+  "INK_COLOR": "#1165B0",
+  "ACCENT_COLOR": "#1165B0",
+  "NAVY_COLOR": "#1165B0"
+}

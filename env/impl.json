@@ -1,0 +1,12 @@
+{
+  "FLAVOR": "impl",
+  "APP_NAME": "SellXpert",
+  "DEFAULT_DOMAIN": "",
+  "LOGO_ASSET": "assets/images/sellxpert_logo.png",
+  "ICON_ASSET": "assets/images/sellxpert_icon.png",
+  "PRIMARY_COLOR": "#E82124",
+  "SECONDARY_COLOR": "#B3B4AE",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#E82124",
+  "NAVY_COLOR": "#1D3855"
+}

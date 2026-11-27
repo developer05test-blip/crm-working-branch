@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "grahvirasat",
+  "APP_NAME": "GrahVirasat",
+  "DEFAULT_DOMAIN": "grahvirasat.co",
+  "LOGO_ASSET": "assets/flavors/grahvirasat/logo.png",
+  "ICON_ASSET": "assets/flavors/grahvirasat/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#1165B0",
+  "SECONDARY_COLOR": "#FF561C",
+  "INK_COLOR": "#1165B0",
+  "ACCENT_COLOR": "#1165B0",
+  "NAVY_COLOR": "#1165B0"
+}

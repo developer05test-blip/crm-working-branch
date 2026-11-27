@@ -1,0 +1,13 @@
+{
+  "FLAVOR": "ykr",
+  "APP_NAME": "Ykr",
+  "DEFAULT_DOMAIN": "ykricl.in",
+  "LOGO_ASSET": "assets/flavors/ykr/logo.png",
+  "ICON_ASSET": "assets/flavors/ykr/icon.png",
+  "LOGO_SQUARE": true,
+  "PRIMARY_COLOR": "#39621D",
+  "SECONDARY_COLOR": "#68B436",
+  "INK_COLOR": "#1D3855",
+  "ACCENT_COLOR": "#39621D",
+  "NAVY_COLOR": "#1D3855"
+}
